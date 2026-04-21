@@ -1,4 +1,4 @@
-# 💳 Flutter Stripe Payment (Full Setup: Android + iOS + Backend)
+# 💳 Flutter Stripe Payment (Full Setup: Android + iOS)
 
 A complete Stripe Payment integration using **Flutter + Payment Sheet + Django backend**.
 
@@ -86,5 +86,5 @@ Future<void> initPayment() async {
     print('Error: $e');
   }
 }
-
 ```
+### ENJOY! HAPPY CODING! 🚀
