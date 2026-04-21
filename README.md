@@ -10,16 +10,28 @@ This repo demonstrates:
 
 ## 📱 Demo Screenshots
 
-### Android
-![Android Screenshot](./android_screenshot.png)
+## 🍏 iOS View
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ffe13aa1-c175-4bc3-b949-31dfd50bf230" width="320"/>
+</p>
 
-### iOS
-![iOS Screenshot](./ios_screenshot.png)
+---
+
+## 🤖 Android View
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/54e98b87-2edd-4854-96f1-d8880b67a43a" width="320"/>
+</p>
 
 ---
 
 
 ## 🛠 Platform Configuration
+### **Add Flutter Official Package**
+1.  **Package Url:** `https://pub.dev/packages/flutter_stripe`
+```kotlin
+    flutter_stripe: ^12.6.0 
+```
+
 ### **Android Setup**
 Stripe requires `FlutterFragmentActivity` to handle native dialogs and security checks.
 
