@@ -6,23 +6,12 @@ This repo demonstrates:
 - ✅ Flutter Stripe SDK integration
 - ✅ Android & iOS configuration
 
----
 
-## 📱 Demo Screenshots
+# 📱 App Screenshots
 
-## 🍏 iOS View
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ffe13aa1-c175-4bc3-b949-31dfd50bf230" width="320"/>
-</p>
-
----
-
-## 🤖 Android View
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/54e98b87-2edd-4854-96f1-d8880b67a43a" width="320"/>
-</p>
-
----
+| 🍏 iOS | 🤖 Android |
+|--------|------------|
+| <img src="https://github.com/user-attachments/assets/ffe13aa1-c175-4bc3-b949-31dfd50bf230" width="320"/> | <img src="https://github.com/user-attachments/assets/54e98b87-2edd-4854-96f1-d8880b67a43a" width="320"/> |
 
 
 ## 🛠 Platform Configuration
