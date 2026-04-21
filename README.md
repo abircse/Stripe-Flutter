@@ -48,8 +48,8 @@ Run these commands to ensure a clean environment:
 
 ```bash
 flutter clean -> Clean Project
-flutter pub get. -> Re import packages
-cd android./ -> Checkout to Android Directory
+flutter pub get -> Re import packages
+cd android -> Checkout to Android Directory
 ./gradlew clean -> Clean gradle
 cd ..  -> Checkout to Root Directory again
 flutter run -> Run flutter App
